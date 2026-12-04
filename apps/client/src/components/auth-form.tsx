@@ -89,7 +89,7 @@ export function AuthForm() {
             <button
               type="button"
               onClick={toggle}
-              className="font-medium text-foreground underline-offset-4 hover:underline"
+              className="font-medium text-foreground underline-offset-4 hover:underline cursor-pointer"
             >
               {isRegister ? "Sign in" : "Register"}
             </button>

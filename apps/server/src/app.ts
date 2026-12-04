@@ -1,4 +1,3 @@
-import { isProduction } from "./config/session";
 import { sessionMiddleware } from "./config/session";
 import authRoutes from "./routes/auth.routes";
 import cors from "cors";
