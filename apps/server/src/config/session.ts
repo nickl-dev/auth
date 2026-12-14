@@ -13,7 +13,8 @@ if (!sessionSecret || sessionSecret.length < 32) {
 export const sessionMiddleware = session({
   store: new PgStore({
     pool,
-    tableName: "user_sessions",
+    schemaName: "auth_app",
+    tableName: "user_sessions_auth",
     createTableIfMissing: true
   }),
   name: "auth.sid",
